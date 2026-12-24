@@ -11,17 +11,9 @@ config_version=5
 [application]
 
 config/name="Futbol"
+run/main_scene="uid://bok7t4jf48tkl"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
-
-[display]
-
-window/size/viewport_width=280
-window/size/viewport_height=180
-window/size/window_width_override=5
-window/size/window_height_override=5
-window/stretch/mode="viewport"
-window/stretch/scale_mode="integer"
 
 [physics]
 
