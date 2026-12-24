@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bok7t4jf48tkl"]
+
+[node name="World" type="Node2D" unique_id=1250124354]
+
+[node name="Background" type="Node2D" parent="." unique_id=1359010004]
+
+[node name="Grass" type="Sprite2D" parent="Background" unique_id=1585954697]
