@@ -23,5 +23,17 @@ centered = false
 texture = ExtResource("3_5a7ea")
 centered = false
 
+[node name="Player0" parent="." unique_id=387533431 instance=ExtResource("2_8j60k")]
+position = Vector2(491, 184)
+
 [node name="Player" parent="." unique_id=87964822 instance=ExtResource("2_8j60k")]
 position = Vector2(410, 185)
+control_scheme = 1
+
+[node name="Player2" parent="." unique_id=1945256339 instance=ExtResource("2_8j60k")]
+position = Vector2(459, 227)
+control_scheme = 2
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=569754211]
+position = Vector2(447, 196)
+zoom = Vector2(2, 2)
