@@ -19,6 +19,10 @@ config/icon="res://icon.svg"
 
 KeyUtils="*uid://dvy3gmc6yh1ds"
 
+[debug]
+
+gdscript/warnings/unused_signal=0
+
 [input]
 
 p1_up={
