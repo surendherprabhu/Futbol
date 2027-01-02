@@ -36,4 +36,4 @@ control_scheme = 2
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=569754211]
 position = Vector2(447, 196)
-zoom = Vector2(2.5, 2.5)
+zoom = Vector2(3.5, 3.5)
